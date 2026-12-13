@@ -1,11 +1,17 @@
 name: Real model smoke test
-# Ручной запуск: скачивает реальные веса и требует больше ресурсов, чем unit tests.
+# Скачивает реальные веса. Запускается вручную и при изменениях ML-интеграции.
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - '.github/workflows/model-smoke.yml'
+      - 'scripts/fetch_samples.py'
+      - 'ecowatch/inference.py'
+      - 'ecowatch/analysis.py'
+      - 'requirements*.txt'
+permissions:
+  contents: read
 jobs:
   model:
     runs-on: ubuntu-latest
@@ -17,11 +23,36 @@ jobs:
           python-version: '3.11'
       - run: python -m pip install -r requirements-ml.txt
       - run: python scripts/fetch_samples.py --count 3
-      - run: python -m speciesnet.scripts.run_model --folders input/samples --predictions_json predictions.json
-      - run: python -c "import json; from ecowatch.analysis import normalize, summarize; r=summarize(normalize(json.load(open('predictions.json')))); print(r['metrics']); assert r['metrics']['valid'] > 0"
+      - name: Run real inference and check all samples
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from ecowatch.analysis import normalize, summarize
+          from ecowatch.inference import run_speciesnet
+
+          # Вызываем тот же адаптер, который использует приложение.
+          document = run_speciesnet(Path('input/samples'), Path('predictions.json'))
+          result = summarize(normalize(document))
+          manifest = json.loads(Path('input/samples/manifest.json').read_text())
+          frames = {row['file']: row for row in result['frames']}
+          assert set(frames) == {item['file'] for item in manifest}
+          assert result['metrics']['images'] == result['metrics']['valid'] == len(manifest)
+          assert result['metrics']['errors'] == 0
+          assert all(row['model'] != 'не указан' for row in frames.values())
+          assert frames['01_african_elephants.jpg']['status'] == 'animal'
+          assert frames['01_african_elephants.jpg']['species_labels']
+          assert frames['02_human.jpg']['status'] == 'human_activity'
+          assert frames['03_blank.jpg']['status'] == 'no_detection'
+          assert any(alert['kind'] == 'human_activity' for alert in result['alerts'])
+          Path('summary.json').write_text(json.dumps(result, indent=2, ensure_ascii=False))
+          print(json.dumps(result['metrics'], indent=2))
+          PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: real-model-output
           path: |
             predictions.json
+            summary.json
             input/samples/manifest.json
