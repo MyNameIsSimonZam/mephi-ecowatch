@@ -9,11 +9,11 @@ python -m compileall -q ecowatch scripts run.py
 node --check static/app.js
 ```
 
-[Те же тесты в GitHub Actions](https://github.com/MyNameIsSimonZam/mephi-ecowatch/actions/runs/49085478707) прошли на Ubuntu с Python 3.11.
+[Те же тесты в GitHub Actions](https://github.com/MyNameIsSimonZam/mephi-ecowatch/actions/runs/49085936792) прошли на Ubuntu с Python 3.11.
 
 ## Интерфейс
 
-В [задаче UI](https://github.com/MyNameIsSimonZam/mephi-ecowatch/actions/runs/49085478707/job/150989818747) Chromium через Playwright обращался к настоящему HTTP-серверу Uvicorn. Проверены демо, показатели, изменение порога, фильтр ручной проверки, окно деталей, CSV с 18 строками, импорт JSON и экран шириной 390 px. Ошибок JavaScript не было. `dashboard.png` взят из этого прогона.
+В [задаче UI](https://github.com/MyNameIsSimonZam/mephi-ecowatch/actions/runs/49085936792/job/150991263882) Chromium через Playwright обращался к настоящему HTTP-серверу Uvicorn. Проверены демо, показатели, изменение порога, фильтр ручной проверки, окно деталей, CSV с 18 строками, импорт JSON и экран шириной 390 px. Ошибок JavaScript не было. `dashboard.png` взят из этого прогона.
 
 Отдельно проверены задержанный пересчёт и сбой импорта: CSV сохраняет пороги видимой таблицы, а неудачная загрузка оставляет прежние данные и показывает ошибку. Для этих двух случаев ответ сервера намеренно задерживается или подменяется ошибкой. Остальные запросы идут через HTTP. Код сценария находится в `scripts/check_ui.py`, скриншоты и CSV в артефакте `ui-check-output`.
 
