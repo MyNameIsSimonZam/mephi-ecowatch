@@ -5,6 +5,7 @@ __pycache__/
 .DS_Store
 runs/
 input/
+tests-artifacts/
 *.pt
 *.pth
 *.onnx
