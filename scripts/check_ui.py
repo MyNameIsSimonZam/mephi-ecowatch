@@ -72,7 +72,7 @@ def check_page(page):
     metric(page, 2, 3)
     expect(page.locator("#source")).to_have_text("Синтетическое демо")
     expect(page.locator("#notice")).to_have_text("Загружены демонстрационные данные.")
-    page.screenshot(path=str(OUTPUT / "dashboard.png"), full_page=True)
+    page.screenshot(path=str(OUTPUT / "dashboard.png"))
     demo_csv = download_csv(page, "demo.csv")
     assert len(demo_csv) == 18
     assert {row["source"] for row in demo_csv} == {"demo"}
@@ -188,7 +188,7 @@ def main():
             wait_for_server(process)
             with sync_playwright() as playwright:
                 browser = playwright.chromium.launch()
-                page = browser.new_page(viewport={"width": 1440, "height": 1100})
+                page = browser.new_page(viewport={"width": 1440, "height": 1260})
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 try:
