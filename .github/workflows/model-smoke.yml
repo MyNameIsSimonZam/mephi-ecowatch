@@ -1,6 +1,11 @@
 name: Real model smoke test
 # Ручной запуск: скачивает реальные веса и требует больше ресурсов, чем unit tests.
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/model-smoke.yml'
 jobs:
   model:
     runs-on: ubuntu-latest
