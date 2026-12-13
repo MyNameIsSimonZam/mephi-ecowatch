@@ -1,0 +1,324 @@
+{
+  "info": {
+    "format_version": "20261015",
+    "synthetic": true
+  },
+  "predictions": [
+    {
+      "filepath": "example_01.jpg",
+      "date": "2026-11-01",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.95,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Carnivora;Canidae;Vulpes;vulpes;red fox",
+            "score": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_02.jpg",
+      "date": "2026-11-01",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.88,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Artiodactyla;Cervidae;Capreolus;capreolus;roe deer",
+            "score": 0.88
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_03.jpg",
+      "date": "2026-11-01",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.92,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Carnivora;Canidae;Vulpes;vulpes;red fox",
+            "score": 0.92
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_04.jpg",
+      "date": "2026-11-02",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": []
+    },
+    {
+      "filepath": "example_05.jpg",
+      "date": "2026-11-02",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "2",
+          "conf": 0.91,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "filepath": "example_06.jpg",
+      "date": "2026-11-02",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.81,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Lagomorpha;Leporidae;Lepus;europaeus;European hare",
+            "score": 0.81
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_07.jpg",
+      "date": "2026-11-03",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.89,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Artiodactyla;Cervidae;Capreolus;capreolus;roe deer",
+            "score": 0.89
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_08.jpg",
+      "date": "2026-11-03",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.91,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "unknown",
+            "score": 0.42
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_09.jpg",
+      "date": "2026-11-03",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": []
+    },
+    {
+      "filepath": "example_10.jpg",
+      "date": "2026-11-04",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "3",
+          "conf": 0.86,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "filepath": "example_11.jpg",
+      "date": "2026-11-04",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.92,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Artiodactyla;Cervidae;Capreolus;capreolus;roe deer",
+            "score": 0.92
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_12.jpg",
+      "date": "2026-11-04",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.87,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Carnivora;Canidae;Vulpes;vulpes;red fox",
+            "score": 0.87
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_13.jpg",
+      "date": "2026-11-05",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [],
+      "failures": [
+        "DETECTOR"
+      ]
+    },
+    {
+      "filepath": "example_14.jpg",
+      "date": "2026-11-05",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": []
+    },
+    {
+      "filepath": "example_15.jpg",
+      "date": "2026-11-05",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.78,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Lagomorpha;Leporidae;Lepus;europaeus;European hare",
+            "score": 0.78
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_16.jpg",
+      "date": "2026-11-06",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.84,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Artiodactyla;Cervidae;Capreolus;capreolus;roe deer",
+            "score": 0.84
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_17.jpg",
+      "date": "2026-11-06",
+      "camera": "Лес A",
+      "model_version": "синтетический пример",
+      "detections": [
+        {
+          "category": "1",
+          "conf": 0.91,
+          "bbox": [
+            0.22,
+            0.3,
+            0.53,
+            0.45
+          ],
+          "processed_classification": {
+            "class": "demo;Mammalia;Carnivora;Canidae;Vulpes;vulpes;red fox",
+            "score": 0.91
+          }
+        }
+      ]
+    },
+    {
+      "filepath": "example_18.jpg",
+      "date": "2026-11-06",
+      "camera": "Опушка B",
+      "model_version": "синтетический пример",
+      "detections": []
+    }
+  ]
+}
